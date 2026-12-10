@@ -284,7 +284,7 @@ section{position:relative}
 .footer ul a{color:var(--green-100);font-size:.96rem;transition:color .2s}
 .footer ul a:hover{color:var(--gold-400)}
 .footer__bottom{border-top:1px solid rgba(230,239,234,.14);padding-top:1.6rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;font-size:.82rem;color:rgba(230,239,234,.6)}
-.footer__bottom a{color:var(--gold-400)}
+.footer__bottom a{color:var(--gold-400);display:inline-block;padding:.55rem .15rem}
 .tax{background:rgba(201,162,39,.1);border:1px solid rgba(201,162,39,.3);padding:1rem 1.2rem;border-radius:2px;font-size:.86rem;color:var(--green-100);margin-top:1.2rem}
 .tax b{color:var(--gold-400)}.tax__mark{color:var(--gold-500)}
 
@@ -425,8 +425,10 @@ a.scard:hover{border-color:var(--gold-500);transform:translateY(-2px)}
 .past .scard img{max-height:46px}
 
 /* ========== TWO-STEP FORMS ========== */
-.steps{display:flex;align-items:center;gap:.6rem;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--ink-500);margin:0 0 .9rem}
+.steps{display:flex;align-items:center;gap:.6rem;padding-right:44px;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--ink-500);margin:0 0 .9rem}
 .steps b{color:var(--green-800)}
+.steps b,.steps span{white-space:nowrap}
+@media(max-width:600px){.steps{letter-spacing:.06em;gap:.45rem}.steps .sep{width:14px}}
 .steps .sep{width:22px;height:1px;background:rgba(18,61,43,.3)}
 .tiersum{background:var(--green-100);border-radius:3px;padding:.75rem .95rem;font-size:.86rem;line-height:1.5;color:var(--green-800);margin:.6rem 0 0}
 fieldset.field{border:0;padding:0;margin:0 0 1rem;min-width:0}
@@ -460,7 +462,9 @@ fieldset.field{border:0;padding:0;margin:0 0 1rem;min-width:0}
   .hero__cta .btn:first-child{grid-column:1/-1}
   .hide-sm{display:none}
   .hero__bg img{object-position:58% 50%}
-  .hero__facts{margin-top:1.6rem}
+  .hero__facts{margin-top:1.6rem;display:grid;grid-template-columns:1fr 1fr;column-gap:1.2rem}
+  .hero__fact{margin-right:0;padding-right:0;border-right:0}
+  .hero__fact .v{font-size:1.02rem}
   /* swipeable rows instead of very long stacks */
   .tiers__grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:.8rem;padding:14px var(--gutter) .8rem;margin-inline:calc(-1*var(--gutter));-webkit-overflow-scrolling:touch}
   .tier{flex:0 0 84%;scroll-snap-align:center}
@@ -564,7 +568,7 @@ fieldset.field{border:0;padding:0;margin:0 0 1rem;min-width:0}
       <span class="line l2"><i>in the</i></span>
       <span class="line l3"><i>Desert.</i></span>
     </h1>
-    <p class="hero__sub">A student-run classic &amp; custom car show under Pusch Ridge — where the automotive students of Canyon del Oro High School turn horsepower into hands-on careers.</p>
+    <p class="hero__sub">A student-run classic &amp; custom car show under the Catalina Mountains — where the automotive students of Canyon del Oro High School turn horsepower into hands-on careers.</p>
     <div class="hero__cta">
       <a class="btn" data-bind="regHref" href="https://carshowpro.com/events/view/3444">Register Your Car <span class="arw">→</span></a>
       <a class="btn btn--ghost" href="mail-in-registration-2027.pdf" download="Diamonds-in-the-Desert-2027-Mail-In-Registration.pdf" target="_blank" rel="noopener">Mail-in Form<span class="hide-sm"> (PDF)</span> <span class="arw">↓</span></a>
@@ -628,7 +632,7 @@ fieldset.field{border:0;padding:0;margin:0 0 1rem;min-width:0}
       <div class="dcard reveal" data-d="1">
         <span class="n">02 · Location</span>
         <h3>Oro Valley Marketplace</h3>
-        <p>12155 N. Oracle Rd, Oro Valley, AZ 85737 — the Walmart lot at Oro Valley Marketplace, under Pusch Ridge.</p>
+        <p>12155 N. Oracle Rd, Oro Valley, AZ 85737 — the Walmart lot at Oro Valley Marketplace, right under the Catalinas.</p>
       </div>
       <div class="dcard reveal" data-d="2">
         <span class="n">03 · Who shows</span>
@@ -810,7 +814,7 @@ fieldset.field{border:0;padding:0;margin:0 0 1rem;min-width:0}
       </div>
       <p class="tiers__compare">Each level includes everything in the level below it, and your logo grows with your tier.</p>
       <div class="tiers__booth" id="booths">
-        <div><b>Vendor booth</b> — a 10×10 space for retail, direct sales, arts &amp; crafts, swap meet, or antiques. <span class="muted">Check-in 9 AM, setup 9–10 AM. An Oro Valley Public Market License ($20/yr, prorated) is required. <a data-flow="vendor" data-vendor="nonprofit" href="#booths">Non-profit? Booths are $10, apply here.</a></span></div>
+        <div><b>Vendor booth</b> — a 10×10 space for retail, direct sales, arts &amp; crafts, swap meet, or antiques. <span class="muted">Check-in 7:30 AM, setup 7–9 AM. An Oro Valley Public Market License ($20/yr, prorated) is required. <a data-flow="vendor" data-vendor="nonprofit" href="#booths">Non-profit? Booths are $20, apply here.</a></span></div>
         <div class="tiers__boothbuy">
           <div class="tiers__boothprice">$75</div>
           <a class="btn" data-flow="vendor" data-pay="payBooth" href="#booths">Reserve a booth <span class="arw">→</span></a>
@@ -925,7 +929,7 @@ fieldset.field{border:0;padding:0;margin:0 0 1rem;min-width:0}
   <div class="container finalcta__in reveal">
     <p class="eyebrow" data-bind="eyebrow">SATURDAY · MARCH 6, 2027 · ORO VALLEY, AZ</p>
     <h2>Bring a car. Back a <em>future.</em></h2>
-    <p>One day under Pusch Ridge puts real tools in students' hands. Register, sponsor, or donate — and be part of it.</p>
+    <p>One day in Oro Valley puts real tools in students' hands. Register, sponsor, or donate — and be part of it.</p>
     <div class="finalcta__btns">
       <a class="btn" data-bind="regHref" href="https://carshowpro.com/events/view/3444">Register Your Car <span class="arw">→</span></a>
       <a class="btn btn--ghost" href="#support">Sponsor / Donate</a>
@@ -952,6 +956,7 @@ fieldset.field{border:0;padding:0;margin:0 0 1rem;min-width:0}
           <li><a href="#details">Event Details</a></li>
           <li><a href="#register">Register</a></li>
           <li><a href="#support">Sponsor &amp; Donate</a></li>
+          <li><a href="#booths">Vendors</a></li>
           <li><a href="#faq">FAQ</a></li>
         </ul>
       </div>
@@ -1046,7 +1051,7 @@ fieldset.field{border:0;padding:0;margin:0 0 1rem;min-width:0}
         <legend>Booth type <span class="req">*</span></legend>
         <div class="choice">
           <label><input type="radio" name="Vendor type" value="Retail / direct sales / arts &amp; crafts / swap meet / antiques ($75)" checked /><span>Retail, direct sales, arts &amp; crafts, swap meet, or antiques<small>$75 per 10×10 space</small></span></label>
-          <label><input type="radio" name="Vendor type" value="Non-profit ($10)" /><span>Non-profit providing information or services<small>$10 per 10×10 space. We'll contact you about payment.</small></span></label>
+          <label><input type="radio" name="Vendor type" value="Non-profit ($20)" /><span>Non-profit providing information or services<small>$20 per 10×10 space. We'll contact you about payment.</small></span></label>
         </div>
       </fieldset>
       <div class="field"><label for="v_count">Number of booths</label><select id="v_count" name="Booths"><option>1</option><option>2</option><option>3</option><option>4</option></select></div>
@@ -1061,7 +1066,7 @@ fieldset.field{border:0;padding:0;margin:0 0 1rem;min-width:0}
         <summary>Vendor rules (please read)</summary>
         <ul>
           <li>Spaces are first-come, first-served. Your application and non-refundable payment confirm your spot.</li>
-          <li>Check-in 9 AM, setup 9–10 AM, show 10 AM – 2 PM. Please don't set up or close early unless arranged in advance.</li>
+          <li>Check-in 7:30 AM, setup 7–9 AM, show 10 AM – 2 PM. Please don't set up or close early unless arranged in advance.</li>
           <li>The Town of Oro Valley requires a Public Market License ($20/yr, prorated). <a href="https://www.orovalleyaz.gov/Government/Departments/Community-and-Economic-Development/Services/Apply-for-a-Business-License" target="_blank" rel="noopener">Apply here</a>.</li>
           <li>You're responsible for your entire booth setup: tables, chairs, displays, and signs.</li>
           <li>You're responsible for your own sales tax (currently 8.7%).</li>
@@ -1218,7 +1223,7 @@ function openSlot(t){
 const FORM_ON = /^https?:\/\//.test(CONFIG.formEndpoint||"");
 document.querySelectorAll("[data-pay]").forEach(el=>{
   const url=CONFIG[el.dataset.pay];
-  if(!url || (FORM_ON && el.dataset.flow)) return;
+  if(!url || (el.dataset.flow && (FORM_ON || el.dataset.flow==="vendor"))) return;
   el.setAttribute("href",url);
   el.setAttribute("target","_blank");
   el.setAttribute("rel","noopener");
@@ -1271,7 +1276,7 @@ const fsuccess=document.getElementById("formSuccess");
 const successPay=document.getElementById("successPay");
 const COPY={
   sponsor:{ title:"Sponsor the <em>show.</em>", sub:"Takes about a minute. Your answers go straight to our sponsorship team." },
-  vendor:{ title:"Reserve a <em>booth.</em>", sub:"Saturday, March 6, 2027 · Check-in 9 AM · Setup 9–10 AM · Show 10 AM – 2 PM" }
+  vendor:{ title:"Reserve a <em>booth.</em>", sub:"Saturday, March 6, 2027 · Check-in 7:30 AM · Setup 7–9 AM · Show 10 AM – 2 PM" }
 };
 let lastFocus=null, current="sponsor";
 function tierKey(level){ return (level||"").toLowerCase(); }
@@ -1303,7 +1308,7 @@ function openForm(type, opts){
     if(opts.level) f.querySelector("#s_level").value=opts.level;
     if(opts.payment==="invoice") f.querySelector('input[name="Payment"][value^="Check"]').checked=true;
   }
-  if(type==="vendor" && opts.vendor==="nonprofit") f.querySelector('input[name="Vendor type"][value^="Non-profit"]').checked=true;
+  if(type==="vendor") f.querySelector(opts.vendor==="nonprofit" ? 'input[name="Vendor type"][value^="Non-profit"]' : 'input[name="Vendor type"][value^="Retail"]').checked=true;
   refreshForm(type);
   modal.classList.add("open"); modal.setAttribute("aria-hidden","false");
   document.body.style.overflow="hidden";
@@ -1350,10 +1355,10 @@ Object.entries(forms).forEach(([type,f])=>f.addEventListener("submit",async e=>{
   for(const [k,v] of fd.entries()){ if(k==="_hp"||v==="") continue; data[k]=data[k]?data[k]+", "+v:v; }
   data["Submitted"]=new Date().toLocaleString("en-US",{timeZone:"America/Phoenix"});
   const dest=destFor(type), first=String(data["Contact name"]||"").split(" ")[0]||"there";
-  data["Next step"]= dest ? "Sent to Square checkout" : (type==="sponsor" ? "Wants check / Zelle / invoice" : "Non-profit: contact about $10 payment");
+  data["Next step"]= dest ? "Sent to Square checkout" : (type==="sponsor" ? "Wants check / Zelle / invoice" : "Non-profit: contact about $20 payment");
   const followUp = type==="sponsor"
     ? `Thanks, ${first}! We'll email you payment details for your ${data.Level} sponsorship within a few days. Please send your logo to ${CONFIG.email}.`
-    : `Thanks, ${first}! Your non-profit booth application is in. We'll contact you about the $10 payment.`;
+    : `Thanks, ${first}! Your non-profit booth application is in. We'll contact you about the $20 payment.`;
 
   if(FORM_ON){
     const btn=f.querySelector("[data-submit]"); btn.disabled=true;
